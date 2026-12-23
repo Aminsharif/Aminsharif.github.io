@@ -62,9 +62,10 @@ through `services/index.html`; the legacy `.html` pages redirect to them.
 
 ## Deploying
 
-Commit the static files and push to `main`; GitHub Pages serves the repository
-root at `https://aminsharif.github.io/` (no `CNAME` file is used). Keep the
-canonical host as `https://aminsharif.com` in page metadata, `sitemap.xml` and
+Commit the static files and push to `main`; GitHub Pages is configured for
+Actions, so `.github/workflows/pages.yml` publishes the repository root at
+`https://aminsharif.github.io/` (no `CNAME` file is used). Keep the canonical
+host as `https://aminsharif.com` in page metadata, `sitemap.xml` and
 `robots.txt`.
 
 Never place API keys, SMTP passwords, database credentials or `.env` files in
