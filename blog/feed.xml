@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Amin Sharif — Insights</title>
+    <link>https://aminsharif.com/blog</link>
+    <atom:link href="https://aminsharif.com/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <description>Independent AI automation specialist building n8n workflows, CRM integrations and AI agents for growing businesses. Founder-led, with a software engineering background.</description>
+    <language>en</language>
+    <lastBuildDate>Wed, 23 Dec 2026 10:24:08 GMT</lastBuildDate>
+    <item>
+      <title>How AI Voice Agents Handle Appointment Scheduling</title>
+      <link>https://aminsharif.com/blog/ai-voice-agent-appointment-scheduling</link>
+      <guid isPermaLink="true">https://aminsharif.com/blog/ai-voice-agent-appointment-scheduling</guid>
+      <description>How AI voice agents answer calls, check real calendar availability, book appointments and log everything to your CRM — plus what to get right before deploying one.</description>
+      <pubDate>Fri, 16 Oct 2026 06:30:00 GMT</pubDate>
+      <dc:creator>Amin Sharif</dc:creator>
+      <category>AI Voice</category>
+    </item>
+    <item>
+      <title>n8n vs Zapier vs Make: Which Automation Tool Fits?</title>
+      <link>https://aminsharif.com/blog/n8n-vs-zapier-vs-make</link>
+      <guid isPermaLink="true">https://aminsharif.com/blog/n8n-vs-zapier-vs-make</guid>
+      <description>An honest comparison of n8n, Zapier and Make for business automation — flexibility, pricing models, hosting, and which platform suits which type of business.</description>
+      <pubDate>Fri, 16 Oct 2026 06:30:00 GMT</pubDate>
+      <dc:creator>Amin Sharif</dc:creator>
+      <category>Comparison</category>
+    </item>
+    <item>
+      <title>How to Cut Manual Data Entry with n8n and AI</title>
+      <link>https://aminsharif.com/blog/cut-manual-data-entry-with-n8n-and-ai</link>
+      <guid isPermaLink="true">https://aminsharif.com/blog/cut-manual-data-entry-with-n8n-and-ai</guid>
+      <description>A practical way to find, measure and remove the copy-paste work that quietly consumes hours every week, with n8n patterns that keep the data reliable.</description>
+      <pubDate>Fri, 16 Oct 2026 06:30:00 GMT</pubDate>
+      <dc:creator>Amin Sharif</dc:creator>
+      <category>Automation Strategy</category>
+    </item>
+    <item>
+      <title>How to Connect n8n with HubSpot for Automation</title>
+      <link>https://aminsharif.com/blog/connect-n8n-with-hubspot</link>
+      <guid isPermaLink="true">https://aminsharif.com/blog/connect-n8n-with-hubspot</guid>
+      <description>How to connect n8n with HubSpot to sync contacts, create and update deals, and trigger follow-ups automatically — with practical duplicate-handling and reliability tips.</description>
+      <pubDate>Fri, 16 Oct 2026 06:30:00 GMT</pubDate>
+      <dc:creator>Amin Sharif</dc:creator>
+      <category>HubSpot</category>
+    </item>
+    <item>
+      <title>How to Automate Lead Management with n8n</title>
+      <link>https://aminsharif.com/blog/automate-lead-management-with-n8n</link>
+      <guid isPermaLink="true">https://aminsharif.com/blog/automate-lead-management-with-n8n</guid>
+      <description>A practical guide to automating lead management with n8n — capturing leads, enriching and scoring them, routing to your CRM, and triggering follow-ups without manual entry.</description>
+      <pubDate>Fri, 16 Oct 2026 06:30:00 GMT</pubDate>
+      <dc:creator>Amin Sharif</dc:creator>
+      <category>n8n</category>
+    </item>
+    <item>
+      <title>Error Handling and Monitoring for n8n Workflows</title>
+      <link>https://aminsharif.com/blog/n8n-error-handling-monitoring</link>
+      <guid isPermaLink="true">https://aminsharif.com/blog/n8n-error-handling-monitoring</guid>
+      <description>Practical error handling and monitoring patterns for n8n — retries, idempotency, alerting, and the common mistakes that make production automations fail silently.</description>
+      <pubDate>Fri, 16 Oct 2026 06:30:00 GMT</pubDate>
+      <dc:creator>Amin Sharif</dc:creator>
+      <category>Reliability</category>
+    </item>
+  </channel>
+</rss>

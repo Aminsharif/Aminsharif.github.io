@@ -1,0 +1,18 @@
+{
+  "name": "Amin Sharif — AI automation",
+  "short_name": "AminSharif",
+  "description": "Independent AI automation specialist building n8n workflows, CRM integrations and AI agents for growing businesses. Founder-led, with a software engineering background.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f4ee",
+  "theme_color": "#e8552e",
+  "lang": "en",
+  "categories": ["business", "technology", "productivity"],
+  "icons": [
+    { "src": "/images/live/favicons/favicon-32x32.png", "sizes": "32x32", "type": "image/png" },
+    { "src": "/images/live/favicons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/images/live/favicons/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/images/live/favicons/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

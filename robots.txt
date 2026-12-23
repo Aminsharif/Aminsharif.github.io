@@ -1,8 +1,115 @@
-User-agent: *
+﻿User-Agent: *
 Allow: /
-
-# JSON endpoints and the admin panel share this origin; neither belongs in search.
 Disallow: /admin
+Disallow: /portal
+Disallow: /auth
 Disallow: /api/
+Disallow: /login
+Disallow: /reset-password
+Disallow: /forgot-password
+Disallow: /mfa
+Disallow: /accept-invitation
+Disallow: /verify-email
+Disallow: /thank-you
+Disallow: /book-consultation/confirmed
+Disallow: /book-consultation/manage
 
+User-Agent: Amazonbot
+Disallow: /
+
+User-Agent: Applebot-Extended
+Disallow: /
+
+User-Agent: Bytespider
+Disallow: /
+
+User-Agent: CCBot
+Disallow: /
+
+User-Agent: ClaudeBot
+Disallow: /
+
+User-Agent: Diffbot
+Disallow: /
+
+User-Agent: Google-Extended
+Disallow: /
+
+User-Agent: GPTBot
+Disallow: /
+
+User-Agent: omgili
+Disallow: /
+
+User-Agent: anthropic-ai
+Disallow: /
+
+User-Agent: Claude-Web
+Disallow: /
+
+User-Agent: cohere-ai
+Disallow: /
+
+User-Agent: MistralAI-Training
+Disallow: /
+
+User-Agent: meta-externalagent
+Disallow: /
+
+User-Agent: GoogleOther
+Disallow: /
+
+User-Agent: Baiduspider
+Disallow: /
+
+User-Agent: PetalBot
+Disallow: /
+
+User-Agent: AwarioSmartBot
+Disallow: /
+
+User-Agent: AwarioRssBot
+Disallow: /
+
+User-Agent: Google-CloudVertexBot
+Disallow: /
+
+User-Agent: QualifiedBot
+Disallow: /
+
+User-Agent: Cotoyogi
+Disallow: /
+
+User-Agent: ICC-Crawler
+Disallow: /
+
+User-Agent: atlassian-bot
+Disallow: /
+
+User-Agent: FishBot
+Disallow: /
+
+User-Agent: BorderxBot
+Disallow: /
+
+User-Agent: NavuBot
+Disallow: /
+
+User-Agent: SemrushBot-SWA
+Disallow: /
+
+User-Agent: WARDBot
+Disallow: /
+
+User-Agent: magpie-crawler
+Disallow: /
+
+User-Agent: KimiBot
+Disallow: /
+
+User-Agent: CitibotSiteCrawler
+Disallow: /
+
+Host: https://aminsharif.com
 Sitemap: https://aminsharif.com/sitemap.xml
+

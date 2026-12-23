@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="lgTitle lgDesc">
+  <title id="lgTitle">Lead capture and outreach automation architecture</title>
+  <desc id="lgDesc">Illustrative n8n workflow: lead sources feed normalization and deduplication, AI enrichment and scoring, personalized outreach, reply tracking, and CRM follow-up. This is an architecture diagram, not a results dashboard.</desc>
+
+  <defs>
+    <linearGradient id="lgBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08142b"/>
+      <stop offset="0.55" stop-color="#0d2148"/>
+      <stop offset="1" stop-color="#132c5a"/>
+    </linearGradient>
+    <linearGradient id="lgCard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#132a52"/>
+      <stop offset="1" stop-color="#0c1d3b"/>
+    </linearGradient>
+    <pattern id="lgDots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#ffffff" fill-opacity="0.04"/>
+    </pattern>
+    <marker id="lgArrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L8,3 z" fill="#5da9ff"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#lgBg)"/>
+  <rect width="1200" height="675" fill="url(#lgDots)"/>
+
+  <text x="64" y="78" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700">
+    Lead Capture &amp; Outreach Automation
+  </text>
+  <text x="64" y="116" fill="#9fc3ef" font-family="Arial, Helvetica, sans-serif" font-size="20">
+    Illustrative n8n workflow architecture
+  </text>
+
+  <!-- Stage 1 -->
+  <g>
+    <rect x="64" y="176" width="220" height="150" rx="14" fill="url(#lgCard)" stroke="#2c5d99"/>
+    <text x="84" y="212" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Lead sources</text>
+    <text x="84" y="244" fill="#a9c4e4" font-family="Arial, Helvetica, sans-serif" font-size="15">Forms · CSV · APIs</text>
+    <text x="84" y="270" fill="#a9c4e4" font-family="Arial, Helvetica, sans-serif" font-size="15">Webhooks · imports</text>
+    <text x="84" y="296" fill="#7f9fc4" font-family="Arial, Helvetica, sans-serif" font-size="13">Normalise incoming fields</text>
+  </g>
+
+  <path d="M292 251 L344 251" stroke="#5da9ff" stroke-width="3" marker-end="url(#lgArrow)"/>
+
+  <!-- Stage 2 -->
+  <g>
+    <rect x="352" y="176" width="220" height="150" rx="14" fill="url(#lgCard)" stroke="#2c5d99"/>
+    <text x="372" y="212" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Deduplicate</text>
+    <text x="372" y="244" fill="#a9c4e4" font-family="Arial, Helvetica, sans-serif" font-size="15">Stable lead IDs</text>
+    <text x="372" y="270" fill="#a9c4e4" font-family="Arial, Helvetica, sans-serif" font-size="15">Duplicate checks</text>
+    <text x="372" y="296" fill="#7f9fc4" font-family="Arial, Helvetica, sans-serif" font-size="13">Validate before every write</text>
+  </g>
+
+  <path d="M580 251 L632 251" stroke="#5da9ff" stroke-width="3" marker-end="url(#lgArrow)"/>
+
+  <!-- Stage 3 -->
+  <g>
+    <rect x="640" y="176" width="220" height="150" rx="14" fill="url(#lgCard)" stroke="#2c5d99"/>
+    <text x="660" y="212" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Enrich &amp; score</text>
+    <text x="660" y="244" fill="#a9c4e4" font-family="Arial, Helvetica, sans-serif" font-size="15">Company data</text>
+    <text x="660" y="270" fill="#a9c4e4" font-family="Arial, Helvetica, sans-serif" font-size="15">LLM fit scoring</text>
+    <text x="660" y="296" fill="#7f9fc4" font-family="Arial, Helvetica, sans-serif" font-size="13">Structured AI output</text>
+  </g>
+
+  <path d="M868 251 L920 251" stroke="#5da9ff" stroke-width="3" marker-end="url(#lgArrow)"/>
+
+  <!-- Stage 4 -->
+  <g>
+    <rect x="928" y="176" width="208" height="150" rx="14" fill="url(#lgCard)" stroke="#2c5d99"/>
+    <text x="948" y="212" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Outreach</text>
+    <text x="948" y="244" fill="#a9c4e4" font-family="Arial, Helvetica, sans-serif" font-size="15">Personalised email</text>
+    <text x="948" y="270" fill="#a9c4e4" font-family="Arial, Helvetica, sans-serif" font-size="15">Rate-limited sending</text>
+    <text x="948" y="296" fill="#7f9fc4" font-family="Arial, Helvetica, sans-serif" font-size="13">Delivery tracking</text>
+  </g>
+
+  <!-- Return path -->
+  <path d="M1032 334 L1032 388 L1064 388" stroke="#5da9ff" stroke-width="3" fill="none" marker-end="url(#lgArrow)"/>
+  <path d="M64 388 L64 334" stroke="#5da9ff" stroke-width="3" fill="none" marker-end="url(#lgArrow)"/>
+
+  <!-- Stage 5 -->
+  <g>
+    <rect x="640" y="360" width="220" height="150" rx="14" fill="url(#lgCard)" stroke="#2c5d99"/>
+    <text x="660" y="396" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Reply tracking</text>
+    <text x="660" y="428" fill="#a9c4e4" font-family="Arial, Helvetica, sans-serif" font-size="15">Classify replies</text>
+    <text x="660" y="454" fill="#a9c4e4" font-family="Arial, Helvetica, sans-serif" font-size="15">Stop on response</text>
+    <text x="660" y="480" fill="#7f9fc4" font-family="Arial, Helvetica, sans-serif" font-size="13">Follow-up limits</text>
+  </g>
+
+  <path d="M632 435 L580 435" stroke="#5da9ff" stroke-width="3" marker-end="url(#lgArrow)"/>
+
+  <!-- Stage 6 -->
+  <g>
+    <rect x="352" y="360" width="220" height="150" rx="14" fill="url(#lgCard)" stroke="#2c5d99"/>
+    <text x="372" y="396" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">CRM / follow-up</text>
+    <text x="372" y="428" fill="#a9c4e4" font-family="Arial, Helvetica, sans-serif" font-size="15">Write status</text>
+    <text x="372" y="454" fill="#a9c4e4" font-family="Arial, Helvetica, sans-serif" font-size="15">Schedule next step</text>
+    <text x="372" y="480" fill="#7f9fc4" font-family="Arial, Helvetica, sans-serif" font-size="13">Log failures for retry</text>
+  </g>
+
+  <!-- Footer note -->
+  <rect x="64" y="560" width="1072" height="64" rx="12" fill="#0a1832" stroke="#23466f"/>
+  <text x="88" y="585" fill="#cfe1f7" font-family="Arial, Helvetica, sans-serif" font-size="15">
+    Architecture illustration based on the documented build. It is not a live dashboard and contains no measured business results.
+  </text>
+  <text x="88" y="609" fill="#7f9fc4" font-family="Arial, Helvetica, sans-serif" font-size="13">
+    Technologies shown in the project record: n8n · OpenAI · Google Sheets · Gmail API · REST APIs
+  </text>
+</svg>
